@@ -1,0 +1,50 @@
+// Catppuccin Frappé — Sky accent
+// Palette & semantic mappings follow the official Catppuccin Style Guide.
+
+@use "../catppuccin" as ctp;
+@use "../colors" with (
+  // Surfaces (Surface 0 -> Base -> Mantle -> Crust)
+  $bg-elevated: ctp.get("frappe", "surface0"),
+  $bg:          ctp.get("frappe", "base"),
+  $bg-dark:     ctp.get("frappe", "mantle"),
+  $bg-crust:    ctp.get("frappe", "crust"),
+
+  // Typography (Text -> Subtext 1 -> Subtext 0 -> Overlay 1 -> Overlay 0)
+  $fg:           ctp.get("frappe", "text"),
+  $fg-secondary: ctp.get("frappe", "subtext1"),
+  $fg-muted:     ctp.get("frappe", "subtext0"),
+  $fg-disabled:  ctp.get("frappe", "overlay1"),
+  $fg-subtle:    ctp.get("frappe", "overlay0"),
+  $on-accent:    ctp.on-accent("frappe"),
+
+  // Accent
+  $accent:        ctp.get("frappe", "sky"),
+  $accent-strong: ctp.accent-strong("frappe", "sky"),
+
+  // Semantic status & links
+  $error:   ctp.get("frappe", "red"),
+  $warning: ctp.get("frappe", "yellow"),
+  $success: ctp.get("frappe", "green"),
+  $link:    ctp.get("frappe", "blue"),
+
+  // Window controls
+  $wm-close:           ctp.get("frappe", "red"),
+  $wm-close-active:    ctp.wm-active("frappe", "red"),
+  $wm-maximize:        ctp.get("frappe", "green"),
+  $wm-maximize-active: ctp.wm-active("frappe", "green"),
+  $wm-minimize:        ctp.get("frappe", "yellow"),
+  $wm-minimize-active: ctp.wm-active("frappe", "yellow"),
+
+  // Component surfaces, borders & scrollbars
+  $panel-bg:               ctp.panel-bg("frappe"),
+  $notification-bg:        ctp.notification-bg("frappe"),
+  $tooltip-bg:             ctp.tooltip-bg("frappe"),
+  $modal-bg:               ctp.modal-bg("frappe"),
+  $overlay-dark:           ctp.overlay-dark("frappe"),
+  $border-subtle:          ctp.border-subtle("frappe"),
+  $border-color:           ctp.border-color("frappe"),
+  $border-outer:           ctp.border-outer("frappe"),
+  $scrollbar-handle:       ctp.get("frappe", "surface2"),
+  $scrollbar-handle-hover: ctp.get("frappe", "overlay0"),
+);
+@use "../cinnamon";

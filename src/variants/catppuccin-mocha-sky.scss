@@ -1,0 +1,50 @@
+// Catppuccin Mocha — Sky accent
+// Palette & semantic mappings follow the official Catppuccin Style Guide.
+
+@use "../catppuccin" as ctp;
+@use "../colors" with (
+  // Surfaces (Surface 0 -> Base -> Mantle -> Crust)
+  $bg-elevated: ctp.get("mocha", "surface0"),
+  $bg:          ctp.get("mocha", "base"),
+  $bg-dark:     ctp.get("mocha", "mantle"),
+  $bg-crust:    ctp.get("mocha", "crust"),
+
+  // Typography (Text -> Subtext 1 -> Subtext 0 -> Overlay 1 -> Overlay 0)
+  $fg:           ctp.get("mocha", "text"),
+  $fg-secondary: ctp.get("mocha", "subtext1"),
+  $fg-muted:     ctp.get("mocha", "subtext0"),
+  $fg-disabled:  ctp.get("mocha", "overlay1"),
+  $fg-subtle:    ctp.get("mocha", "overlay0"),
+  $on-accent:    ctp.on-accent("mocha"),
+
+  // Accent
+  $accent:        ctp.get("mocha", "sky"),
+  $accent-strong: ctp.accent-strong("mocha", "sky"),
+
+  // Semantic status & links
+  $error:   ctp.get("mocha", "red"),
+  $warning: ctp.get("mocha", "yellow"),
+  $success: ctp.get("mocha", "green"),
+  $link:    ctp.get("mocha", "blue"),
+
+  // Window controls
+  $wm-close:           ctp.get("mocha", "red"),
+  $wm-close-active:    ctp.wm-active("mocha", "red"),
+  $wm-maximize:        ctp.get("mocha", "green"),
+  $wm-maximize-active: ctp.wm-active("mocha", "green"),
+  $wm-minimize:        ctp.get("mocha", "yellow"),
+  $wm-minimize-active: ctp.wm-active("mocha", "yellow"),
+
+  // Component surfaces, borders & scrollbars
+  $panel-bg:               ctp.panel-bg("mocha"),
+  $notification-bg:        ctp.notification-bg("mocha"),
+  $tooltip-bg:             ctp.tooltip-bg("mocha"),
+  $modal-bg:               ctp.modal-bg("mocha"),
+  $overlay-dark:           ctp.overlay-dark("mocha"),
+  $border-subtle:          ctp.border-subtle("mocha"),
+  $border-color:           ctp.border-color("mocha"),
+  $border-outer:           ctp.border-outer("mocha"),
+  $scrollbar-handle:       ctp.get("mocha", "surface2"),
+  $scrollbar-handle-hover: ctp.get("mocha", "overlay0"),
+);
+@use "../cinnamon";

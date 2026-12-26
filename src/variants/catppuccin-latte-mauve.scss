@@ -1,0 +1,50 @@
+// Catppuccin Latte — Mauve accent
+// Palette & semantic mappings follow the official Catppuccin Style Guide.
+
+@use "../catppuccin" as ctp;
+@use "../colors" with (
+  // Surfaces (Surface 0 -> Base -> Mantle -> Crust)
+  $bg-elevated: ctp.get("latte", "surface0"),
+  $bg:          ctp.get("latte", "base"),
+  $bg-dark:     ctp.get("latte", "mantle"),
+  $bg-crust:    ctp.get("latte", "crust"),
+
+  // Typography (Text -> Subtext 1 -> Subtext 0 -> Overlay 1 -> Overlay 0)
+  $fg:           ctp.get("latte", "text"),
+  $fg-secondary: ctp.get("latte", "subtext1"),
+  $fg-muted:     ctp.get("latte", "subtext0"),
+  $fg-disabled:  ctp.get("latte", "overlay1"),
+  $fg-subtle:    ctp.get("latte", "overlay0"),
+  $on-accent:    ctp.on-accent("latte"),
+
+  // Accent
+  $accent:        ctp.get("latte", "mauve"),
+  $accent-strong: ctp.accent-strong("latte", "mauve"),
+
+  // Semantic status & links
+  $error:   ctp.get("latte", "red"),
+  $warning: ctp.get("latte", "yellow"),
+  $success: ctp.get("latte", "green"),
+  $link:    ctp.get("latte", "blue"),
+
+  // Window controls
+  $wm-close:           ctp.get("latte", "red"),
+  $wm-close-active:    ctp.wm-active("latte", "red"),
+  $wm-maximize:        ctp.get("latte", "green"),
+  $wm-maximize-active: ctp.wm-active("latte", "green"),
+  $wm-minimize:        ctp.get("latte", "yellow"),
+  $wm-minimize-active: ctp.wm-active("latte", "yellow"),
+
+  // Component surfaces, borders & scrollbars
+  $panel-bg:               ctp.panel-bg("latte"),
+  $notification-bg:        ctp.notification-bg("latte"),
+  $tooltip-bg:             ctp.tooltip-bg("latte"),
+  $modal-bg:               ctp.modal-bg("latte"),
+  $overlay-dark:           ctp.overlay-dark("latte"),
+  $border-subtle:          ctp.border-subtle("latte"),
+  $border-color:           ctp.border-color("latte"),
+  $border-outer:           ctp.border-outer("latte"),
+  $scrollbar-handle:       ctp.get("latte", "surface2"),
+  $scrollbar-handle-hover: ctp.get("latte", "overlay0"),
+);
+@use "../cinnamon";

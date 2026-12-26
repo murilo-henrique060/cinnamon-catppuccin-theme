@@ -1,0 +1,50 @@
+// Catppuccin Macchiato — Teal accent
+// Palette & semantic mappings follow the official Catppuccin Style Guide.
+
+@use "../catppuccin" as ctp;
+@use "../colors" with (
+  // Surfaces (Surface 0 -> Base -> Mantle -> Crust)
+  $bg-elevated: ctp.get("macchiato", "surface0"),
+  $bg:          ctp.get("macchiato", "base"),
+  $bg-dark:     ctp.get("macchiato", "mantle"),
+  $bg-crust:    ctp.get("macchiato", "crust"),
+
+  // Typography (Text -> Subtext 1 -> Subtext 0 -> Overlay 1 -> Overlay 0)
+  $fg:           ctp.get("macchiato", "text"),
+  $fg-secondary: ctp.get("macchiato", "subtext1"),
+  $fg-muted:     ctp.get("macchiato", "subtext0"),
+  $fg-disabled:  ctp.get("macchiato", "overlay1"),
+  $fg-subtle:    ctp.get("macchiato", "overlay0"),
+  $on-accent:    ctp.on-accent("macchiato"),
+
+  // Accent
+  $accent:        ctp.get("macchiato", "teal"),
+  $accent-strong: ctp.accent-strong("macchiato", "teal"),
+
+  // Semantic status & links
+  $error:   ctp.get("macchiato", "red"),
+  $warning: ctp.get("macchiato", "yellow"),
+  $success: ctp.get("macchiato", "green"),
+  $link:    ctp.get("macchiato", "blue"),
+
+  // Window controls
+  $wm-close:           ctp.get("macchiato", "red"),
+  $wm-close-active:    ctp.wm-active("macchiato", "red"),
+  $wm-maximize:        ctp.get("macchiato", "green"),
+  $wm-maximize-active: ctp.wm-active("macchiato", "green"),
+  $wm-minimize:        ctp.get("macchiato", "yellow"),
+  $wm-minimize-active: ctp.wm-active("macchiato", "yellow"),
+
+  // Component surfaces, borders & scrollbars
+  $panel-bg:               ctp.panel-bg("macchiato"),
+  $notification-bg:        ctp.notification-bg("macchiato"),
+  $tooltip-bg:             ctp.tooltip-bg("macchiato"),
+  $modal-bg:               ctp.modal-bg("macchiato"),
+  $overlay-dark:           ctp.overlay-dark("macchiato"),
+  $border-subtle:          ctp.border-subtle("macchiato"),
+  $border-color:           ctp.border-color("macchiato"),
+  $border-outer:           ctp.border-outer("macchiato"),
+  $scrollbar-handle:       ctp.get("macchiato", "surface2"),
+  $scrollbar-handle-hover: ctp.get("macchiato", "overlay0"),
+);
+@use "../cinnamon";

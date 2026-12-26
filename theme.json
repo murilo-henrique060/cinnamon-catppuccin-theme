@@ -1,0 +1,8 @@
+{
+  "name": "Catppuccin",
+  "version": "1.0.0",
+  "comment": "Soothing pastel theme for Cinnamon, GTK, and Metacity",
+  "author": "murilo-henrique060",
+  "license": "MIT",
+  "buttonLayout": "close,minimize,maximize:menu"
+}
