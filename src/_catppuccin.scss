@@ -1,5 +1,6 @@
 @use "sass:color";
 @use "sass:map";
+@use "sass:math";
 
 // =============================================================================
 // Official Catppuccin Color Palettes & Style Guide Token Helpers
@@ -163,13 +164,21 @@ $flavors: (
   @return $flavor == "latte";
 }
 
+@function _round-rgb($c) {
+  $r: math.round(color.channel($c, "red", $space: rgb));
+  $g: math.round(color.channel($c, "green", $space: rgb));
+  $b: math.round(color.channel($c, "blue", $space: rgb));
+  $a: color.channel($c, "alpha", $space: rgb);
+  @return rgba($r, $g, $b, $a);
+}
+
 // Deeper/stronger variant for SVG controls & active WM states
 @function accent-strong($flavor, $accent) {
-  @return color.scale(get($flavor, $accent), $lightness: -12%);
+  @return _round-rgb(color.scale(get($flavor, $accent), $lightness: -12%));
 }
 
 @function wm-active($flavor, $token) {
-  @return color.scale(get($flavor, $token), $lightness: -14%);
+  @return _round-rgb(color.scale(get($flavor, $token), $lightness: -14%));
 }
 
 // High-contrast foreground rendered on top of $accent
